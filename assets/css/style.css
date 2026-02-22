@@ -1,0 +1,68 @@
+/* ==========================================================
+   DIGITAL TIME CAPSULE - MASTER STYLESHEET
+   Color Theme: 40% Black, 40% Silver, 20% Gold
+========================================================== */
+
+/* --- ROOT VARIABLES (Easy Color Changing) --- */
+:root {
+    --color-black: #0a0a0a;     /* 40% Backgrounds */
+    --color-silver: #C0C0C0;    /* 40% Text and Borders */
+    --color-gold: #D4AF37;      /* 20% Buttons, Highlights, Accents */
+    --color-dark-gray: #1a1a1a; /* Used for boxes and sidebars */
+    --color-red-alert: #ff4d4d; /* Used for errors and lock icons */
+}
+
+/* ==========================================================
+   1. GLOBAL STYLES (Applies to all pages)
+========================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, sans-serif;
+}
+
+body {
+    background-color: var(--color-black);
+    color: var(--color-silver);
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Common Buttons */
+.btn-gold {
+    background-color: var(--color-gold);
+    color: var(--color-black);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+}
+.btn-gold:hover {
+    background-color: #b5952f;
+}
+
+/* ==========================================================
+   2. PUBLIC PAGES (Login, Register, Index)
+========================================================== */
+/* We will put public landing page styles here */
+
+
+/* ==========================================================
+   3. SIDEBAR NAVIGATION (Used by all dashboards)
+========================================================== */
+/* We will put the sidebar styling here so we don't repeat it */
+
+
+/* ==========================================================
+   4. USER DASHBOARD STYLES
+========================================================== */
+/* Vault cards, upload forms, and notifications go here */
+
+
+/* ==========================================================
+   5. STAFF & ADMIN STYLES
+========================================================== */
+/* Tables for User Management, Logs, and Reports go here */
